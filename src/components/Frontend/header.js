@@ -5,7 +5,7 @@ const Header = ({title}) => {
    <header>
     <div className="container1">
         <div className="Homepage">
-            <h1 style={{color:'#000089',
+            <h1 style={{color:'#3895D3',
                 marginTop:"150px"
                 ,fontSize:"90px"
             }}>AINextGen</h1>
